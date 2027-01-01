@@ -1,7 +1,7 @@
 # .github/workflows/test.yml
 #
-# Nombre y disparadores alineados con STANDARDS.md de Jota-project
-# (https://github.com/Jota-project/.github/blob/main/STANDARDS.md). Dos
+# Nombre y disparadores alineados con STANDARDS.md de fogarhome
+# (https://github.com/fogarhome/.github/blob/main/STANDARDS.md). Dos
 # adaptaciones deliberadas frente a la plantilla del org, ambas decididas
 # explícitamente en vez de copiadas sin más:
 #   - Este repo no separa tests/unit/ de tests/integration/ (es un CLI de
